@@ -28,6 +28,10 @@
       <h2 id="about-heading">Cleanup without retraining</h2>
       <p>CleanGS removes clutter from a pretrained 3D Gaussian scene without retraining. It chooses three views by balancing mask reliability and camera diversity, then keeps Gaussians supported by the target masks in at least two views. Retained geometry, opacity and appearance stay unchanged.</p>
     </section>
+    <figure class="results-banner">
+      <img src="images/cleanup-results.png" alt="Qualitative comparison of ground truth and 3DGS, FlashSplat, GaussianCut, and CleanGS results, including six-times wider views.">
+      <figcaption>Qualitative cleanup results and comparison with baseline methods. The 6× columns show renders at a six-times wider field of view.</figcaption>
+    </figure>
     <section id="explore" aria-labelledby="demo-heading">
       <div class="section-heading"><h2 id="demo-heading">Clean a scene</h2><span class="note">Runs in your browser</span></div>
       <p>Start with roses, or open your own scene: a Gaussian PLY, calibrated COLMAP cameras and images, and PNG target masks.</p>
