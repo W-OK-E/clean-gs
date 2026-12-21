@@ -16,7 +16,7 @@ def stage(destination):
         raise ValueError('Synchronize assets/bibtex.md to docs/citation.bib first.')
     if (ROOT/'assets/nfb-citation.md').read_bytes()!=(ROOT/'docs/nfb-citation.bib').read_bytes():
         raise ValueError('Synchronize assets/nfb-citation.md to docs/nfb-citation.bib first.')
-    files=[Path(name) for name in ['index.html','pilot.css','pilot.mjs','citation.bib','nfb-citation.bib','fonts/roboto-latin.woff2','fonts/OFL.txt','cleanup/NOTICE.txt']]
+    files=[Path(name) for name in ['index.html','pilot.css','pilot.mjs','citation.bib','nfb-citation.bib','images/cleanup-results.png','fonts/roboto-latin.woff2','fonts/OFL.txt','cleanup/NOTICE.txt']]
     for directory in ['selection','cleanup']:
         files.extend(p.relative_to(ROOT/'docs') for p in sorted((ROOT/'docs'/directory).glob('*.mjs')))
     for rel in files:
