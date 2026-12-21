@@ -25,11 +25,13 @@ If you use CleanGS, please cite our paper:
 
 ```bibtex
 @inproceedings{shivottam2026cleangs,
-  title     = {{CleanGS}: Pareto-Guided Post-Hoc Cleanup of {3D} {Gaussian} Splatting Scenes},
   author    = {Shivottam, Jyotirmaya and Kumar, Om and Mishra, Subhankar},
-  booktitle = {Proceedings of the Seventeenth Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)},
+  title     = {{CleanGS}: Pareto-Guided Post-Hoc Cleanup of {3D} {Gaussian} Splatting Scenes},
+  booktitle = {Proceedings of the 17th Indian Conference on Computer Vision, Graphics and Image Processing ({ICVGIP})},
   year      = {2026},
-  publisher = {ACM}
+  publisher = {Association for Computing Machinery},
+  location  = {Kolkata, India},
+  url       = {https://arxiv.org/abs/2601.00913}
 }
 ```
 
