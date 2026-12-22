@@ -1,9 +1,9 @@
-@misc{shivottam2026cleangsparetoguidedposthoccleanup,
-      title={CleanGS: Pareto-Guided Post-Hoc Cleanup of 3D Gaussian Splatting Scenes}, 
-      author={Jyotirmaya Shivottam and Om Kumar and Subhankar Mishra},
-      year={2026},
-      eprint={2601.00913},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2601.00913}, 
+@inproceedings{shivottam2026cleangs,
+  author    = {Shivottam, Jyotirmaya and Kumar, Om and Mishra, Subhankar},
+  title     = {{CleanGS}: Pareto-Guided Post-Hoc Cleanup of {3D} {Gaussian} Splatting Scenes},
+  booktitle = {Proceedings of the 17th Indian Conference on Computer Vision, Graphics and Image Processing ({ICVGIP})},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  location  = {Kolkata, India},
+  url       = {https://arxiv.org/abs/2601.00913}
 }
